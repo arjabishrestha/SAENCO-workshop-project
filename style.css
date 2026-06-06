@@ -1,0 +1,149 @@
+*{
+	margin:0;
+	padding: 0;
+}
+body{
+	background-color: black;
+}
+header{
+	background-color: #621C83;
+	color: #D6F93D;
+	text-align: center;
+	font-family: cambria;
+}
+header h1{
+	font-size: 50px;
+}
+header h3{
+	font-style: italic;
+	font-style: bold;
+	color:#5BCB45 ;
+	font-family: sans-serif;
+}
+nav{
+	background-color: #C296E1;
+}
+marquee{
+		color: #C296E1  ;
+	    background-color: #076652 ;
+	    font-size: 18px;
+	    padding: 2.5px;
+	    margin: 5px;
+}
+nav a{
+	color: #076652;
+	font-size: 22px;
+	text-decoration: underline;
+	margin: 25px;
+	display: inline-block;
+	text-align: center;
+}
+nav a:hover{
+	color: whitesmoke;
+	background-color: black  ;
+}
+.hero_section{
+	background-color:#621C83;
+	font-size: 22px;
+	font-family: arial;
+	color: white;
+	padding: 22px;
+	display: flex;
+}
+section h4{
+	font-family: serif;
+	text-align: center;
+	font-size: 30px;
+	color: floralwhite;
+}
+img{
+	width: 350px;
+	height: 400px;
+}
+article{
+	margin: 10px;
+	padding: 10px;
+}
+ul{
+	margin: 20px;
+}
+.display{
+	font-style:italic;
+}
+.seasons{
+		background-color:darkmagenta;
+	    color: whitesmoke;
+	    padding: 8px;
+	    text-align: center;
+}
+.seasons a{
+	font-size: 26px;
+	padding: 8px;
+	margin: 15px;
+	color: lightsalmon;
+	text-decoration: none;
+}
+.seasons a:hover{
+	color: yellowgreen;
+	background-color: #621C83;
+}
+.summer{
+	background-color:white ;
+	font-family: math;
+	text-align: left;
+	font-size: 24px;
+}
+.summer h3{
+	text-align: center;
+}
+.summer marquee{
+	font-family: fantasy;
+	text-decoration: none;
+	font-size: 14px;
+	color: #076652  ;
+	background-color: #C296E1 ;
+}
+.summer img{
+	height: auto;
+	width: auto;
+}
+.summer article{
+	text-align: center;
+}
+.nav{
+	background-color: #700490;
+	color:wheat;
+	font-size: 24px;
+}
+.nav h3{
+	text-align: center;
+}
+.nav img{
+	height:280px;
+	width:200px;	
+}
+.nav article{
+	text-align: center;
+}
+.inside_ethnic img{
+	height: 210px;
+	width: 320px;
+}
+footer{
+	color:darkmagenta;
+	text-align:center;
+	font-family: lobster,monospace;
+	font-size: 28px;
+	background-color:#C296E1;
+	padding: 15px;
+	margin: 0;
+}
+footer form{
+	font-family: sans-serif;
+	color: black;
+	font-size: 16px;
+}
+footer form p{
+	font-size: 20px;
+	font-style: bold;
+}
